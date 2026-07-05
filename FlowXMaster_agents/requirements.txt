@@ -1,0 +1,9 @@
+# FlowXMaster Agent direct Python dependencies.
+# Install from the repository root with:
+#   pip install -r FlowXMaster_agents/requirements.txt
+
+aiohttp
+google-adk
+litellm
+science-agent-sdk
+bohr-agent-sdk

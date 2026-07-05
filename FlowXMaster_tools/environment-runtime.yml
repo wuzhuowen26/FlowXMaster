@@ -1,0 +1,47 @@
+# FlowXMaster Tools runtime reference environment.
+# This file was curated from the exported online OA runtime environment.
+# It is intended as a deployment/reference aid and is not guaranteed to
+# reproduce the runtime on every platform without manual verification.
+#
+# OpenFOAM, ParaView/pvpython, and MPI are system/runtime dependencies and
+# are not installed by this conda environment file.
+
+name: flowxmaster-tools-runtime
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11.4
+  - pip
+  - pip:
+      # MCP / server
+      - mcp==1.13.1
+      - python-dotenv==1.1.1
+      - pydantic==2.11.1
+      - aiohttp==3.11.14
+      - requests==2.32.3
+
+      # PDF / text
+      - pdfplumber==0.11.5
+
+      # Geometry / image / mesh
+      - numpy==2.2.6
+      - numpy-stl==3.2.0
+      - pillow==11.1.0
+      - pyvista==0.46.3
+      - vtk==9.5.1
+      - rembg==2.0.67
+      - opencv-python-headless==4.12.0.88
+      - onnxruntime==1.22.1
+
+      # GLM / external model SDK
+      - zai-sdk==0.0.3.4
+
+      # Optional runtime utilities observed in the current OA environment
+      - scipy==1.15.2
+      - scikit-image==0.25.2
+      - pymatting==1.1.14
+      - imageio==2.37.0
+      - tqdm==4.67.1
+      - pyyaml==6.0.2
+      - validators==0.35.0

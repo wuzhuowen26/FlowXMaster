@@ -1,0 +1,29 @@
+# FlowXMaster Tools / MCP server direct Python dependencies.
+# Versions are based on the exported online OA conda runtime environment.
+#
+# OpenFOAM, ParaView/pvpython, and MPI are system/runtime dependencies and
+# are intentionally not listed here.
+#
+# rembg, pyvista, and vtk are heavy runtime dependencies used by image,
+# geometry, and visualization-related tools.
+#
+# If a clean runtime later shows missing transitive packages such as
+# onnxruntime or opencv-python-headless, add them after verification.
+
+mcp==1.13.1
+python-dotenv==1.1.1
+pydantic==2.11.1
+
+aiohttp==3.11.14
+requests==2.32.3
+
+pdfplumber==0.11.5
+
+numpy==2.2.6
+numpy-stl==3.2.0
+pillow==11.1.0
+zai-sdk==0.0.3.4
+
+rembg==2.0.67
+pyvista==0.46.3
+vtk==9.5.1

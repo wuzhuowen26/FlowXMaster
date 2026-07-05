@@ -1,0 +1,17 @@
+{
+  "agent": {
+    "module": "agent.py",
+    "name": "FlowXMaster",
+    "welcomeMessage": "Hello! I can help you automate 3D modeling, meshing, simulation calculations, and visualization processes. Please send the urls of one to three images to initiate this workflow."
+  },
+  "ui": {
+    "title": "FlowXMaster"
+  },
+  "server": {
+    "port": 50001,
+    "host": ["*"]
+  },
+  "files": {
+    "watchDirectories": []
+  }
+}

@@ -1,0 +1,64 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# ADK sessions
+.agent_sessions/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Test cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# OpenFOAM runtime artifacts
+processor*/
+postProcessing/
+*.foam
+case_run.log
+
+# Temporary generated models and images
+*.obj
+*.stl
+*.vtk
+*.png
+*.jpg
+*.jpeg
+!examples/assets/
+!examples/assets/**
+!examples/assets/**/*.obj
+!examples/assets/**/*.stl
+!examples/assets/**/*.vtk
+!examples/assets/**/*.png
+!examples/assets/**/*.jpg
+!examples/assets/**/*.jpeg
+!docs/assets/
+!docs/assets/**
+!docs/assets/**/*.obj
+!docs/assets/**/*.stl
+!docs/assets/**/*.vtk
+!docs/assets/**/*.png
+!docs/assets/**/*.jpg
+!docs/assets/**/*.jpeg
+
+# FlowXMaster runtime scratch space
+temp_meshy/
+temp_openfoam_emesh/
+logs/
